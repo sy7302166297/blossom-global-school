@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.blossom_global_school.twa",
+        "sha256_cert_fingerprints": ["41:66:7F:DA:9B:42:DB:50:38:62:04:B5:96:B3:21:43:99:0C:52:E9:DA:17:5A:3F:27:D8:AB:1F:43:BD:12:8C"]
+      }
+    }]
