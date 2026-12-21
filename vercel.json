@@ -1,7 +1,8 @@
 {
   "rewrites": [
     {
-      "source": "/((?!.*\\.apk$).*)",
+            "source": "/((?!\\.well-known/|.*\\.apk$).*)",
+
       "destination": "/index.html"
     }
   ],
