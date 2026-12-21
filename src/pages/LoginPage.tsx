@@ -73,7 +73,7 @@ const ROLE_TABS: RoleTabConfig[] = [
   },
 ];
 
-const APK_DOWNLOAD_URL = '/blossom-app.apk.apk';
+const APK_DOWNLOAD_URL = 'https://github.com/sy7302166297/blossom-global-school/releases/download/v1.0/blossom-app.apk.apk';
 
 
 
