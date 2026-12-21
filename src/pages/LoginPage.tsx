@@ -73,7 +73,8 @@ const ROLE_TABS: RoleTabConfig[] = [
   },
 ];
 
-const APK_DOWNLOAD_URL = '';
+const APK_DOWNLOAD_URL = '/blossoms-app.apk';
+
 
 interface BeforeInstallPromptEvent extends Event {
   prompt: () => Promise<void>;
