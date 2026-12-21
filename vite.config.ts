@@ -12,7 +12,7 @@ export default defineConfig({
       manifest: {
         name: 'The Blossoms Global School',
         short_name: 'Blossoms ERP',
-        description: 'School management portal for The Blossoms Global School — academics, attendance, fees, and communication.',
+        description: 'School management portal for The Blossoms Global School – academics, attendance, fees, and communication.',
         theme_color: '#0F2942',
         background_color: '#FFFFFF',
         display: 'standalone',
@@ -21,7 +21,7 @@ export default defineConfig({
         start_url: '/',
         lang: 'en',
         categories: ['education', 'productivity'],
-              icons: [
+        icons: [
           {
             src: '/icon-192.png',
             sizes: '192x192',
@@ -35,3 +35,12 @@ export default defineConfig({
             purpose: 'any',
           },
         ],
+      },
+    }),
+  ],
+  resolve: {
+    alias: {
+      '@': path.resolve(__dirname, './src'),
+    },
+  },
+});
