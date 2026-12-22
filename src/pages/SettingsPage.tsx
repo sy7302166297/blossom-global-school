@@ -22,6 +22,7 @@ import { AvatarUpload } from '@/components/ui/AvatarUpload';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { FeedbackBanner, type FeedbackState } from '@/components/ui/FeedbackBanner';
 import { StatusBadge } from '@/components/ui/StatusBadge';
+import { ChangePasswordCard } from '@/components/ChangePasswordCard';
 import { useAuth } from '@/contexts/AuthContext';
 import { useSchoolContext } from '@/hooks/useSchoolContext';
 import { useLanguage } from '@/i18n/LanguageContext';
@@ -1216,6 +1217,8 @@ export function SettingsPage({ initialTab = 'profile' }: { initialTab?: Settings
           )}
         </div>
       )}
+            <ChangePasswordCard />
+
     </div>
   );
 }
