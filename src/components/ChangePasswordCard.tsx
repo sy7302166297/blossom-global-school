@@ -1,6 +1,6 @@
 
 import { useState, type FormEvent } from 'react';
-import { supabase } from '@/lib/supabase'; // agar path alag ho toh apne project ke hisaab se adjust kar lena
+import { getSupabaseClient } from '@/lib/supabase'; // agar path alag ho toh apne project ke hisaab se adjust kar lena
 
 export function ChangePasswordCard() {
   const [newPassword, setNewPassword] = useState('');
@@ -22,6 +22,7 @@ export function ChangePasswordCard() {
     }
 
     setLoading(true);
+    const supabase = getSupabaseClient();
     const { error } = await supabase.auth.updateUser({ password: newPassword });
     setLoading(false);
 
